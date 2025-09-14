@@ -1,0 +1,93 @@
+/* Base styles */
+body {
+  background-color: #d8dfe3; 
+  color: #333333;            
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Headings */
+h1, h2, h3, h4 {
+  color: #659fbb; 
+}
+
+/* Navbar */
+.navbar {
+  background-color: #6c708e; /* Lavender Gray */
+}
+
+.navbar .nav-link {
+  color: #524d4d;
+}
+
+.navbar .nav-link:hover {
+  color: #f8bbd0; /* Blush Pink */
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #f8bbd0;
+  border: none;
+  color: #333;
+}
+
+.btn-primary:hover {
+  background-color: #80deea; /* Soft Teal */
+  color: #333;
+}
+
+/* Cards */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #c5cae9;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+html , body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+main {
+  flex: 1;
+}
+
+/* Footer */
+footer {
+
+  background-color: #c5cae9;
+  color: #333333;
+  margin: auto;
+}
+
+footer a {
+  color: #333333;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #f8bbd0;
+}
+
+/* Responsive image + text layout */
+.flex-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.flex-section img {
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+.flex-section p {
+  flex: 1;
+  font-size: 1.1rem;
+}
